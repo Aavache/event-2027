@@ -1,0 +1,8 @@
+# Plain-text guest details and passphrase never get committed
+content/*.html
+!content/examples/
+.passphrase
+node_modules/
+photos/
+# Source invitation files (plain address/contacts)
+data/
